@@ -160,5 +160,5 @@ All commands are tested on:
 ---
 
 <p align="center">
-  If this repo helped you — drop a ⭐
+  If this repo helped you — drop a ⭐ !!!
 </p>
